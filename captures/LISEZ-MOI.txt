@@ -1,0 +1,7 @@
+Déposer ici vos captures d'écran (noms suggérés) :
+
+01_health_up.png          -> les 4 curl /actuator/health avec status UP
+02_loadtest_50.png        -> ./loadtest.sh BOOK_ID 50 (Success / Conflict / Other)
+03_stock_final_zero.png   -> curl /api/books avec stock = 0
+04_fallback_price_0.png   -> pricing arrêté + loadtest.sh + contenu de success.txt avec "price":0.0
+05_metrics_resilience.png -> /actuator/metrics filtré sur "resilience"
